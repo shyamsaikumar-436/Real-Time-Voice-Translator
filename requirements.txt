@@ -1,0 +1,8 @@
+pyside6
+torch
+faster-whisper
+transformers
+sounddevice
+numpy
+scipy
+piper-tts
